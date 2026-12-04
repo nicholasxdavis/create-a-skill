@@ -147,4 +147,4 @@ The package has been structurally checked, but controlled behavioral benchmarks 
 
 ## License
 
-A repository license has not yet been specified.
+MIT.
